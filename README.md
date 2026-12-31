@@ -65,6 +65,8 @@ SEMESTER 1: All Concepts Implementation covered in Semester 1
 
 TOOL DEMO: WANDR (Custom ChatGPT Prompt Maker, Lovable)
 
+Project: Complete course implementation Project
+
 <!--
 - 🔁 Lean Experimentation
 - 🤖 Agentic AI, LLMs (GPT, LangChain)
