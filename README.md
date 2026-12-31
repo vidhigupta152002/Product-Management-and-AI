@@ -39,6 +39,7 @@ Each file in this repository represents a weekly project. Every project includes
 | Week 6 | SaveEase: Auto Saving Jar | Using Wireframe to map a user problem to potential app flows, developing an MVP, and formulating a roadmap|
 | SEMESTER 1 | Campus Connect: AI-Driven Community & Study Coordination | Helping University Students to balance their academic and social lives with the help of AI-based Study Group Matching and Campus Clubs & Events Discovery.|
 | Tool Demo | Hands-on for different tools | WANDR- COMPANION FINDING PLATFORM|
+| Project | Implementation of Course Learnings | RecruitAI|
 
 
 
